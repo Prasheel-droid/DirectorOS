@@ -4,8 +4,8 @@ ENV PORT=8080
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev
-COPY server.mjs ./
-COPY public ./public
+COPY --chown=node:node server.mjs ./
+COPY --chown=node:node public ./public
 USER node
 EXPOSE 8080
 CMD ["node", "server.mjs"]
