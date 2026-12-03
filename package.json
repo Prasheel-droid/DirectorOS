@@ -1,0 +1,25 @@
+{
+  "name": "directoros",
+  "version": "1.0.0",
+  "description": "DirectorOS landing page and private beta application",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check dev.mjs && node --check public/app.mjs && node --check public/schema.mjs",
+    "dev": "node dev.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prasheel-droid/DirectorOS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Prasheel-droid/DirectorOS/issues"
+  },
+  "homepage": "https://github.com/Prasheel-droid/DirectorOS#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "dependencies": {
+    "@google-cloud/firestore": "^9.4.1"
+  }
+}

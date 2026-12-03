@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DirectorOS is an invitation-only studio concept for film directors.">
+  <title>DirectorOS | A private studio for filmmakers</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+<main id="landing">
+  <header class="frame nav">
+    <a class="brand" href="/">Director<span>OS</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#languages">Languages</a><a href="#privacy">Privacy</a>
+    </nav>
+    <div class="actions"><a href="#sign-in" class="button secondary">Sign in</a><a href="#apply" class="button">Request access</a></div>
+  </header>
+  <section class="hero">
+    <div class="frame">
+      <p class="eyebrow">Invitation-only AI studio for film directors</p>
+      <h1>A studio for<br><em>your way of seeing.</em></h1>
+      <p class="lede">Develop your story, define its visual language, and carry your creative decisions from the first draft to the final cut.</p>
+      <div class="actions"><a href="#apply" class="button">Apply for private access</a><a href="#how-it-works" class="button secondary">Explore the workflow</a></div>
+    </div>
+  </section>
+  <section class="frame section">
+    <p class="eyebrow">The director’s workspace</p><h2>Keep the whole film in view.</h2>
+    <p class="lede">Scripts, reference stills, and production notes often live in separate tools. DirectorOS brings the material behind your decisions into one workspace, where you can refer back to it as the film evolves.</p>
+  </section>
+  <section class="frame section" id="features">
+    <p class="eyebrow">Planned capabilities</p><h2>Build on your body of work.</h2>
+    <div class="cards">
+      <article><h3>Creative voice archive</h3><p>Keep your scripts, treatments, and notes together so you can revisit what defines your work.</p></article>
+      <article><h3>Character archetypes</h3><p>Explore recurring character patterns and develop new ones from your influences.</p></article>
+      <article><h3>Visual language</h3><p>Organize stills, lookbooks, and cinematography references as a visual guide for each film.</p></article>
+      <article><h3>Screenplay collaborator</h3><p>Work through scenes, dialogue, and structure with your prior drafts at hand.</p></article>
+      <article><h3>Production memory</h3><p>Find earlier decisions when a scene, location, or creative constraint changes.</p></article>
+      <article><h3>Voice and dictation</h3><p>Capture spoken notes and ideas when you’re on set or away from your desk.</p></article>
+    </div>
+  </section>
+  <section class="band" id="how-it-works"><div class="frame section">
+    <p class="eyebrow">From idea to screen</p><h2>Follow the film through development.</h2>
+    <p class="lede">The studio concept uses the decisions you record across sessions to inform work on scenes, tone, and structure. Each project builds a history you can consult later.</p>
+    <ol class="pipeline" id="pipeline"></ol>
+  </div></section>
+  <section class="frame section" id="languages">
+    <p class="eyebrow">Language coverage planned for the studio</p><h2>Develop your film in your own language.</h2>
+    <div class="language-grid" id="language-grid"></div>
+  </section>
+  <section class="frame section" id="privacy">
+    <p class="eyebrow">Privacy</p><h2>Keep creative material under your control.</h2>
+    <p class="lede">DirectorOS is designed for invitation-only access. This application asks about your filmmaking practice and how to reach you. Keep scripts and other confidential project materials out of your answers.</p>
+  </section>
+  <section class="band" id="access"><div class="frame section">
+    <p class="eyebrow">Private beta</p><h2>Apply for a studio invitation.</h2>
+    <p class="lede">Tell us about the films you make and what you’d like a studio to help you do.</p>
+    <a href="#apply" class="button">Begin application</a>
+  </div></section>
+  <footer class="frame nav"><a class="brand" href="/">Director<span>OS</span></a><a href="#privacy">Privacy</a><a href="#apply">Apply</a></footer>
+</main>
+<main class="frame flow" id="application" hidden>
+  <header class="flow-nav">
+    <button type="button" id="previous" class="secondary">Back to DirectorOS</button>
+    <a class="brand" href="/">Director<span>OS</span></a>
+  </header>
+  <div class="sheet">
+    <progress id="progress" value="1" max="8" aria-label="Application progress"></progress>
+    <p class="eyebrow" id="step-label"></p>
+    <h1 id="step-title" tabindex="-1"></h1>
+    <p id="step-description"></p>
+    <form id="application-form">
+      <div id="fields"></div>
+      <p id="application-status" role="status"></p>
+      <button id="continue" type="submit">Continue</button>
+    </form>
+    <a href="/" class="button" id="finish" hidden>Return to DirectorOS</a>
+  </div>
+</main>
+<main class="frame flow" id="sign-in" hidden>
+  <header class="flow-nav"><a class="button secondary" href="/">Back to DirectorOS</a><a class="brand" href="/">Director<span>OS</span></a></header>
+  <div class="sheet">
+    <p class="eyebrow">Invitation-only access</p><h1>Enter your studio</h1>
+    <p>Studio sign-in is unavailable in this prototype build.</p>
+    <form id="sign-in-form">
+      <label>Email address<input type="email" autocomplete="username" required></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+      <button type="button" id="password-toggle" class="secondary" aria-pressed="false">Show password</button>
+      <button type="submit">Enter studio</button>
+      <p id="sign-in-status" role="status"></p>
+    </form>
+    <a href="#apply">Request an invitation</a>
+  </div>
+</main>
+</body>
+</html>
